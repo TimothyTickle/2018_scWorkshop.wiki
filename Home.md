@@ -22,8 +22,8 @@ For more detail please click on links or go to this repo's wiki.
 ####  9:15 Presentation: [Trajectories](https://docs.google.com/presentation/d/1QB8Sk0dJUMRgY1h0BrsBKfdPm513OPX4RAStxuJ8lNs/edit#slide=id.p) [30 minutes]
 ####  9:45 Practical: Trajectories [45 minutes]
 #### 10:30 Break
-#### 11:00 Presentation: [Gene Set Enrichment](https://docs.google.com/presentation/d/1jIqjfuM25dl6_AO92nNTYlDRsJIDnnOiU6z5QT3d-yU/edit#slide=id.p) [15 minutes]
-#### 11:15 Practical: Gene Set Enrichment [45 minutes]
+#### 11:00 Presentation: [Gene Set Enrichment](https://docs.google.com/presentation/d/1jIqjfuM25dl6_AO92nNTYlDRsJIDnnOiU6z5QT3d-yU/edit#slide=id.p) [30 minutes]
+#### 11:15 Practical: Gene Set Enrichment [30 minutes]
 #### 12:00 Lunch
 #### 13:00 Presentation: [Integrating Data Sets](https://docs.google.com/presentation/d/1V1hS28lX_FazvQyyjQt1rqSRbbZZYAhzvBc1oY79MKY/edit#slide=id.p) [30 minutes]
 #### 13:30 Practical: Integrating Data Sets [45 minutes]
