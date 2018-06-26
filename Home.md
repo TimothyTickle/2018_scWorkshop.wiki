@@ -29,5 +29,5 @@ For more detail please click on links or go to this repo's wiki.
 #### 13:45 Practical: Integrating Data Sets [45 minutes]
 #### 14:30 Presentation: [Emerging trends] [45 minutes]
 #### 15:15 Break
-#### 15:45 Presentation: [A view of projects in the scGenomics community] [60 minutes]
-#### 16:45 Wrap up questions
+#### 15:45 Presentation: [A view of projects in the scGenomics community] [45 minutes]
+#### 16:30 Wrap up questions
