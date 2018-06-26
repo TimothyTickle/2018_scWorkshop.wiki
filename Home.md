@@ -9,7 +9,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 10:30 Break
 #### 11:00 Intro to R and RStudio. [60 minutes]
 #### 12:00 Lunch
-#### 13:00 Presentation: [Single Cell QC Metrics][45 minutes]
+#### 13:00 Presentation: [Single Cell QC Metrics](https://docs.google.com/presentation/d/1U1cdEDwovqUOjcOb2pW4aicEs90RyEbTDOrvOT9OsDk/edit#slide=id.g3d2d724307_0_706)[45 minutes]
 #### 13:30 Practical: Single Cell QC Metrics [45 minutes]
 #### 14:30 Break
 #### 15:00 Presentation: [Clustering and Differential Expression] [45 minutes]
