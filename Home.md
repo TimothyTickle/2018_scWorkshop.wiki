@@ -12,7 +12,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 13:00 Presentation: [Single Cell QC Metrics](https://docs.google.com/presentation/d/1U1cdEDwovqUOjcOb2pW4aicEs90RyEbTDOrvOT9OsDk/edit#slide=id.g3d2d724307_0_706)[45 minutes]
 #### 13:30 Practical: Single Cell QC Metrics [45 minutes]
 #### 14:30 Break
-#### 15:00 Presentation: [Clustering and Differential Expression] [45 minutes]
+#### 15:00 Presentation: [Clustering and Differential Expression](https://docs.google.com/presentation/d/1ywadH2XFagC6L5dAc3F3oBe3N1q685VAtlTZnedou2w/edit#slide=id.p)[45 minutes]
 #### 15:45 Practical: Clustering and Differential Expression [45 minutes]
 #### 16:30 Wrap-up questions
 
