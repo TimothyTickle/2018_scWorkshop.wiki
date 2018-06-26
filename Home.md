@@ -1,5 +1,7 @@
 # 2018_scWorkshop
 
+[Participant Connection Info](participant_connection_info)
+
 ## Agenda
 For more detail please click on links or go to this repo's wiki.
 
