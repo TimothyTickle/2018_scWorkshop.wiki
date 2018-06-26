@@ -18,8 +18,8 @@ For more detail please click on links or go to this repo's wiki.
 
 
 ### Day 2
-####  9:00 Review and questions [15 minutes]
-####  9:15 Presentation: [Trajectories] [30 minutes]
+####  9:15 Review and questions [15 minutes]
+####  9:30 Presentation: [Trajectories] [30 minutes]
 ####  9:45 Practical: Trajectories [45 minutes]
 #### 10:30 Break
 #### 11:00 Presentation: [Gene Set Enrichment] [30 minutes]
