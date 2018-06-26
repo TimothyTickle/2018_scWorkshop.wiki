@@ -19,15 +19,15 @@ For more detail please click on links or go to this repo's wiki.
 
 ### Day 2
 ####  9:15 Review and questions [15 minutes]
-####  9:30 Presentation: [Trajectories] [30 minutes]
-####  9:45 Practical: Trajectories [45 minutes]
-#### 10:30 Break
-#### 11:00 Presentation: [Gene Set Enrichment] [30 minutes]
-#### 11:15 Practical: Gene Set Enrichment [30 minutes]
-#### 12:00 Lunch
-#### 13:00 Presentation: [Integrating Data Sets][30 minutes]
-#### 13:30 Practical: Integrating Data Sets [45 minutes]
-#### 14:15 Presentation: [Emerging trends] [45 minutes]
-#### 15:00 Break
-#### 15:30 Presentation: [A view of projects in the scGenomics community] [60 minutes]
-#### 16:30 Wrap up questions
+####  9:45 Presentation: [Trajectories] [30 minutes]
+#### 10:00 Practical: Trajectories [45 minutes]
+#### 10:45 Break
+#### 11:15 Presentation: [Gene Set Enrichment] [30 minutes]
+#### 11:30 Practical: Gene Set Enrichment [30 minutes]
+#### 12:15 Lunch
+#### 13:15 Presentation: [Integrating Data Sets][30 minutes]
+#### 13:45 Practical: Integrating Data Sets [45 minutes]
+#### 14:30 Presentation: [Emerging trends] [45 minutes]
+#### 15:15 Break
+#### 15:45 Presentation: [A view of projects in the scGenomics community] [60 minutes]
+#### 16:45 Wrap up questions
