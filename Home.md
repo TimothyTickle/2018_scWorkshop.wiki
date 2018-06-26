@@ -4,7 +4,7 @@
 For more detail please click on links or go to this repo's wiki.
 
 ### **Day 1**
-####  9:00 [Welcome and Introductions](https://docs.google.com/presentation/d/1N-smXWxZg70WHdXEyaSkF_zIMjwjeeLZ0xGMpbyuRZ0/edit#slide=id.p) [30 minutes]
+####  9:15 [Welcome and Introductions](https://docs.google.com/presentation/d/1N-smXWxZg70WHdXEyaSkF_zIMjwjeeLZ0xGMpbyuRZ0/edit#slide=id.p) [30 minutes]
 ####  9:30 [What is scRNA-Seq and how it compares to population](https://docs.google.com/presentation/d/1Ko57xMcJ2iuqnOcQ9MQnWZptq0LgeX3BgyPsNFE0AXQ/edit#slide=id.g3d20eca7d9_0_346) [60 minutes]
 #### 10:30 Break
 #### 11:00 Intro to R and RStudio. [60 minutes]
