@@ -22,7 +22,7 @@ For more detail please click on links or go to this repo's wiki.
 ### Day 2
 #### 9:15 Practical continued: [Single Cell QC Metrics](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/single_cell_qc_metrics.Rmd)[30 minutes]
 ####  9:45 Review and questions [15 minutes]
-#### 10:00 Presentation: [Clustering and Differential Expression](https://docs.google.com/presentation/d/1ywadH2XFagC6L5dAc3F3oBe3N1q685VAtlTZnedou2w/edit#slide=id.p)[45 minutes]
+#### 10:00 Presentation: [Clustering and Differential Expression](https://docs.google.com/presentation/d/1ywadH2XFagC6L5dAc3F3oBe3N1q685VAtlTZnedou2w/edit#slide=id.p)[60 minutes]
 #### 11:00 Coffee Break
 #### 11:30 Practical: Clustering and Differential Expression [30 minutes]
 #### 12:00 Lunch
