@@ -5,7 +5,7 @@
 ## Docker Container
 All practicals in this workshop can be ran in the following docker instance.
 [https://hub.docker.com/r/trinityctat/2018_bern](https://hub.docker.com/r/trinityctat/2018_bern)
-To start the docker instance you have to map the image to your browser. Here is an example command; after this command go in your browser and access [http://localhost:10000][http://localhost:10000] (user and password are both "training").
+To start the docker instance you have to map the image to your browser. Here is an example command; after this command go in your browser and access [http://localhost:10000](http://localhost:10000) (user and password are both "training").
 docker run --rm -ti -v /path/local/data:/home/training -p 10000:8787 trinityctat/2018_bern:latest
 
 ## Agenda
