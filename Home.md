@@ -12,7 +12,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 11:00 [Intro to R and RStudio](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/intro_to_r/intro_to_r.Rpres)[60 minutes]
 #### 12:00 Lunch
 #### 13:00 Presentation: [Single Cell QC Metrics](https://docs.google.com/presentation/d/1U1cdEDwovqUOjcOb2pW4aicEs90RyEbTDOrvOT9OsDk/edit#slide=id.g3d2d724307_0_706)[45 minutes]
-#### 13:30 Practical: Single Cell QC Metrics [45 minutes]
+#### 13:30 Practical: [Single Cell QC Metrics](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/single_cell_qc_metrics.Rmd)[45 minutes]
 #### 14:30 Break
 #### 15:00 Presentation: [Clustering and Differential Expression](https://docs.google.com/presentation/d/1ywadH2XFagC6L5dAc3F3oBe3N1q685VAtlTZnedou2w/edit#slide=id.p)[45 minutes]
 #### 15:45 Practical: Clustering and Differential Expression [45 minutes]
