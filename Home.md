@@ -33,4 +33,4 @@ For more detail please click on links or go to this repo's wiki.
 #### 14:30 Presentation: [Emerging trends and Projects in the scGenomics Community] [60 minutes]
 #### 15:30 Demo: Collaborative Spaces for scRNA-Seq
 #### 16:00 Wrap up questions
-#### 17:00 Practical: Uploading Studies in the scPortal
+#### 16:30 Practical: Uploading Studies in the scPortal
