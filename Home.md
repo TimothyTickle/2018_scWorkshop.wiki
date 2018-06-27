@@ -20,16 +20,17 @@ For more detail please click on links or go to this repo's wiki.
 
 
 ### Day 2
-####  9:15 Review and questions [15 minutes]
-####  9:45 Presentation: [Trajectories] [30 minutes]
-#### 10:00 Practical: Trajectories [45 minutes]
-#### 10:45 Break
-#### 11:15 Presentation: [Gene Set Enrichment] [30 minutes]
-#### 11:30 Practical: Gene Set Enrichment [30 minutes]
-#### 12:15 Lunch
-#### 13:15 Presentation: [Integrating Data Sets][30 minutes]
-#### 13:45 Practical: Integrating Data Sets [45 minutes]
-#### 14:30 Presentation: [Emerging trends] [45 minutes]
-#### 15:15 Break
-#### 15:45 Presentation: [A view of projects in the scGenomics community] [45 minutes]
-#### 16:30 Wrap up questions
+#### 9:15 Practical continued: [Single Cell QC Metrics](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/single_cell_qc_metrics.Rmd)[30 minutes]
+####  9:45 Review and questions [15 minutes]
+#### 10:00 Presentation: [Clustering and Differential Expression](https://docs.google.com/presentation/d/1ywadH2XFagC6L5dAc3F3oBe3N1q685VAtlTZnedou2w/edit#slide=id.p)[45 minutes]
+#### 11:00 Coffee Break
+#### 11:30 Practical: Clustering and Differential Expression [30 minutes]
+#### 12:00 Lunch
+#### 13:00 Practical: Clustering and Differential Expression continued [30 minutes]
+#### 13:30 Presentation: [Trajectories] [30 minutes]
+#### 14:00 Practical: Trajectories [45 minutes]
+#### 14:45 Break
+#### 14:30 Presentation: [Emerging trends and Projects in the scGenomics Community] [60 minutes]
+#### 15:30 Demo: Collaborative Spaces for scRNA-Seq
+#### 16:00 Wrap up questions
+#### 17:00 Practical: Uploading Studies in the scPortal
