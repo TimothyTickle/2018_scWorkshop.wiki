@@ -30,7 +30,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 13:30 Presentation: [Trajectories] [30 minutes]
 #### 14:00 Practical: Trajectories [45 minutes]
 #### 14:45 Break
-#### 14:30 Presentation: [Emerging trends and Projects in the scGenomics Community] [60 minutes]
+#### 14:30 Presentation: Emerging trends and Projects in the scGenomics Community [60 minutes]
 #### 15:30 Demo: Collaborative Spaces for scRNA-Seq
 #### 16:00 Wrap up questions
 #### 16:30 Practical: Uploading Studies in the scPortal
