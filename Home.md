@@ -38,7 +38,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 12:00 Lunch
 #### 13:00 Practical: [Clustering and Differential Expression continued](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/clustering_differential_expression.Rmd)
 #### 13:30 Presentation: [Trajectories](https://docs.google.com/presentation/d/1QB8Sk0dJUMRgY1h0BrsBKfdPm513OPX4RAStxuJ8lNs/edit#slide=id.g3d31b7bbd3_0_97)
-#### 14:00 Practical: Trajectories
+#### 14:00 Practical: [Trajectories](https://github.com/kstreet13/slingshot/blob/master/vignettes/slingshot.Rmd)
 #### 14:45 Break
 #### 14:30 Presentation: [Emerging trends and Projects in the scGenomics Community](https://docs.google.com/presentation/d/1nlu6qzqbnvmSqrB2ofb4eX5EKk2avhT42bY2WU3avYU/edit#slide=id.g3a375d3497_0_497)
 #### 15:30 Demo: Collaborative Spaces for scRNA-Seq
