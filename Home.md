@@ -32,7 +32,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 11:00 Coffee Break
 #### 11:30 Practical: [Clustering and Differential Expression](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/clustering_differential_expression.Rmd)
 #### 12:00 Lunch
-#### 13:00 Practical: Clustering and Differential Expression continued [30 minutes]
+#### 13:00 Practical: [Clustering and Differential Expression continued](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/clustering_differential_expression.Rmd)
 #### 13:30 Presentation: [Trajectories] [30 minutes]
 #### 14:00 Practical: Trajectories [45 minutes]
 #### 14:45 Break
