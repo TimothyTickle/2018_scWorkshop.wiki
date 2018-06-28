@@ -33,7 +33,7 @@ For more detail please click on links or go to this repo's wiki.
 #### 11:30 Practical: [Clustering and Differential Expression](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/clustering_differential_expression.Rmd)
 #### 12:00 Lunch
 #### 13:00 Practical: [Clustering and Differential Expression continued](https://github.com/TimothyTickle/2018_scWorkshop/blob/master/practicals/clustering_differential_expression.Rmd)
-#### 13:30 Presentation: [Trajectories] [30 minutes]
+#### 13:30 Presentation: [Trajectories](https://docs.google.com/presentation/d/1QB8Sk0dJUMRgY1h0BrsBKfdPm513OPX4RAStxuJ8lNs/edit#slide=id.g3d31b7bbd3_0_97) [30 minutes]
 #### 14:00 Practical: Trajectories [45 minutes]
 #### 14:45 Break
 #### 14:30 Presentation: Emerging trends and Projects in the scGenomics Community [60 minutes]
