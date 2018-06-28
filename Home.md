@@ -4,7 +4,7 @@
 
 ## Docker Container
 All practicals in this workshop can be ran in the following docker instance.
-[https://hub.docker.com/r/trinityctat/2018_bern](https://hub.docker.com/r/trinityctat/2018_bern)
+[https://hub.docker.com/r/trinityctat/2018_bern](https://hub.docker.com/r/trinityctat/2018_bern) . The easiest way to use this container is to install [Docker](https://www.docker.com/community-edition) on your machine and pull the instance with the command docker pull trinityctat/2018:latest
 
 Data can be found [Here](https://data.broadinstitute.org/Trinity/RNASEQ_WORKSHOP/bern_sc_workshop_2018.tar.gz) . You will need to uncompress it to use it in the practicals.
 
